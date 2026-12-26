@@ -1,8 +1,9 @@
+import { API_BASE_URL } from "../config";
 
 import { useCallback, useEffect, useState } from "react";
 import "./StudentPerformance.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 
 function StudentPerformance() {
     const [performance, setPerformance] = useState(null);

@@ -1,8 +1,9 @@
+import { API_ORIGIN } from "../config";
 
 import { useEffect, useState } from "react";
 import "./AIQuestionGenerator.css";
 
-const API_URL = "http://localhost:5000";
+const API_URL = API_ORIGIN;
 
 function AIQuestionGenerator() {
   const [courses, setCourses] = useState([]);

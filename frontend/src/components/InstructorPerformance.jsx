@@ -1,8 +1,9 @@
+import { API_ORIGIN } from "../config";
 
 import { useCallback, useEffect, useState } from "react";
 import "./InstructorPerformance.css";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = API_ORIGIN;
 
 function InstructorPerformance() {
     const [overview, setOverview] = useState({});

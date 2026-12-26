@@ -1,8 +1,9 @@
+import { API_BASE_URL } from "../config";
 
 import { useEffect, useState } from "react";
 import "./StudentBrowseCourses.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 
 function StudentBrowseCourses({ onEnrollmentSuccess }) {
     const [courses, setCourses] = useState([]);

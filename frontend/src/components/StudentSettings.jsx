@@ -1,8 +1,9 @@
+import { API_ORIGIN } from "../config";
 
 import { useEffect, useRef, useState } from "react";
 import "./StudentSettings.css";
 
-const API_URL = "http://localhost:5000";
+const API_URL = API_ORIGIN;
 
 function StudentSettings({ user, onLogout, onAppearanceChange }) {
     const [activeTab, setActiveTab] = useState("profile");

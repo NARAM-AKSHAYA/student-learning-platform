@@ -1,3 +1,4 @@
+import { API_ORIGIN } from "../config";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
@@ -9,7 +10,7 @@ import PerformanceReports from "./PerformanceReports";
 import AdminAssessmentReports from "./AdminAssessmentReports";
 import AdminSettings from "./AdminSettings";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = API_ORIGIN;
 const MAX_IMAGE_SIZE = 2 * 1024 * 1024;
 
 function AdminDashboard({ user, onLogout }) {

@@ -1,8 +1,9 @@
+import { API_BASE_URL } from "../config";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import "./StudentAssessmentAttempt.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 
 function StudentAssessmentAttempt({ assessmentId, onBack, onSubmitted }) {
     const [assessment, setAssessment] = useState(null);

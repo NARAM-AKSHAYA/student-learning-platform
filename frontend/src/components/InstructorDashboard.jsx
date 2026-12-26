@@ -1,3 +1,4 @@
+import { API_ORIGIN } from "../config";
 
 import { useEffect, useRef, useState } from "react";
 import "./InstructorDashboard.css";
@@ -7,7 +8,7 @@ import InstructorAssessments from "./InstructorAssessments";
 import InstructorPerformance from "./InstructorPerformance";
 import InstructorSettings from "./InstructorSettings";
 
-const API_URL = "http://localhost:5000";
+const API_URL = API_ORIGIN;
 
 function InstructorDashboard({ user, onLogout }) {
   const [activeSection, setActiveSection] = useState("dashboard");

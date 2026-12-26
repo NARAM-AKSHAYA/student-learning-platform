@@ -1,3 +1,4 @@
+import { API_ORIGIN } from "../config";
 
 import { useEffect, useState } from "react";
 import "./CourseManagement.css";
@@ -34,7 +35,7 @@ function CourseManagement() {
 
   // Common API request
   const apiRequest = async (endpoint, options = {}) => {
-    const response = await fetch(`http://localhost:5000${endpoint}`, {
+    const response = await fetch(`${API_ORIGIN}${endpoint}`, {
       ...options,
       headers: {
         "Content-Type": "application/json",

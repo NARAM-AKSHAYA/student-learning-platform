@@ -1,8 +1,9 @@
+import { API_BASE_URL } from "../config";
 
 import { useEffect, useState } from "react";
 import "./StudentAssessmentResults.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 
 function StudentAssessmentResults({ assessmentId, onBack }) {
     const [data, setData] = useState(null);

@@ -1,8 +1,9 @@
+import { API_ORIGIN } from "../config";
 
 import { useEffect, useRef, useState } from "react";
 import "./InstructorSettings.css";
 
-const API_URL = "http://localhost:5000";
+const API_URL = API_ORIGIN;
 
 const DEFAULT_SETTINGS = {
   appearance_preferences: {

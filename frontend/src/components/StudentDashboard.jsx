@@ -1,3 +1,4 @@
+import { API_BASE_URL } from "../config";
 
 import { useCallback, useEffect, useState } from "react";
 import "./StudentDashboard.css";
@@ -10,7 +11,7 @@ import StudentPerformance from "./StudentPerformance";
 import StudentAIAssistant from "./StudentAIAssistant";
 import StudentSettings from "./StudentSettings";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 
 const isSubmittedStatus = (status) =>
     status === "submitted" || status === "auto_submitted";

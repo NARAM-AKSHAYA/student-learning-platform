@@ -1,8 +1,9 @@
+import { API_BASE_URL, API_ORIGIN as SHARED_API_ORIGIN } from "../config";
 
 import { useEffect, useState } from "react";
 import "./StudentLearningMaterials.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 
 function StudentLearningMaterials() {
     const [materials, setMaterials] = useState([]);
@@ -82,7 +83,7 @@ function StudentLearningMaterials() {
             if (material.download_url) {
                 setDownloadingId(material.id);
 
-                const API_ORIGIN = "http://localhost:5000";
+                const API_ORIGIN = SHARED_API_ORIGIN;
 
 const downloadPath = material.download_url.startsWith("http")
     ? material.download_url

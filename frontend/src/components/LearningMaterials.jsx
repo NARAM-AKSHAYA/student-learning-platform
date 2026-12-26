@@ -1,8 +1,9 @@
+import { API_ORIGIN } from "../config";
 
 import { useEffect, useState } from "react";
 import "./LearningMaterials.css";
 
-const API_URL = "http://localhost:5000";
+const API_URL = API_ORIGIN;
 
 const ALLOWED_TYPES = [
   ".pdf", ".doc", ".docx", ".ppt", ".pptx", ".txt",

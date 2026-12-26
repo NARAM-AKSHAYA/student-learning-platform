@@ -1,7 +1,8 @@
+import { API_ORIGIN } from "../config";
 import { useCallback, useEffect, useState } from "react";
 import "./EnrollmentManagement.css";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = API_ORIGIN;
 
 function EnrollmentManagement() {
   const [stats, setStats] = useState({

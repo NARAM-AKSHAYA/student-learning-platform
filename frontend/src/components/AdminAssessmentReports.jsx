@@ -1,3 +1,4 @@
+import { API_ORIGIN } from "../config";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
@@ -19,7 +20,7 @@ import autoTable from "jspdf-autotable";
 
 import "./AdminAssessmentReports.css";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = API_ORIGIN;
 
 const STATUS_COLORS = {
   draft: "#94a3b8",
