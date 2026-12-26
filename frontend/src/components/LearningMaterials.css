@@ -1,0 +1,392 @@
+
+/* LEARNING MATERIALS */
+
+.learning-materials {
+  width: 100%;
+  color: #172b4d;
+}
+
+.lm-heading,
+.lm-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.lm-heading h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #172b4d;
+}
+
+.lm-heading p,
+.lm-list-heading p,
+.lm-section-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.lm-total {
+  background: #e8eef8;
+  color: #24477e;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ALERTS */
+
+.lm-alert {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.lm-alert-error {
+  background: #fff0f0;
+  color: #b42318;
+  border: 1px solid #f5c2c2;
+}
+
+.lm-alert-success {
+  background: #e9f8ef;
+  color: #187343;
+  border: 1px solid #b7e4c7;
+}
+
+/* CARDS */
+
+.lm-upload-card,
+.lm-list-card {
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.lm-section-heading {
+  margin-bottom: 23px;
+}
+
+.lm-section-heading h2,
+.lm-list-heading h2 {
+  color: #172b4d;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+/* FORM */
+
+.lm-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.lm-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.lm-full-width {
+  grid-column: 1 / -1;
+}
+
+.lm-form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #344563;
+}
+
+.lm-form-group input,
+.lm-form-group select,
+.lm-form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d5dce8;
+  border-radius: 7px;
+  font-size: 14px;
+  color: #26364d;
+  background: white;
+  outline: none;
+  font-family: Arial, sans-serif;
+}
+
+.lm-form-group input:focus,
+.lm-form-group select:focus,
+.lm-form-group textarea:focus {
+  border-color: #315b96;
+  box-shadow: 0 0 0 3px rgba(49, 91, 150, 0.1);
+}
+
+.lm-form-group textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+.lm-form-group input[type="file"] {
+  background: #f8faff;
+  cursor: pointer;
+}
+
+.lm-form-group small {
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.lm-selected-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #f0f5ff;
+  border-radius: 7px;
+  padding: 11px;
+  font-size: 12px;
+  color: #24477e;
+  overflow-wrap: anywhere;
+}
+
+.lm-upload-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 23px;
+}
+
+.lm-primary-button {
+  padding: 12px 21px;
+  background: #24477e;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lm-primary-button:hover {
+  background: #172b4d;
+}
+
+.lm-primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* MATERIAL FILTERS */
+
+.lm-list-heading {
+  margin-bottom: 20px;
+}
+
+.lm-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.lm-filters input,
+.lm-filters select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d5dce8;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+  font-size: 14px;
+}
+
+.lm-filters input:focus,
+.lm-filters select:focus {
+  border-color: #315b96;
+}
+
+/* MATERIAL TABLE */
+
+.lm-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.lm-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.lm-table th,
+.lm-table td {
+  padding: 15px 13px;
+  text-align: left;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+}
+
+.lm-table th {
+  background: #f7f9fc;
+  color: #52627a;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.lm-material-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 190px;
+}
+
+.lm-file-icon {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #edf3ff;
+  border-radius: 8px;
+  font-size: 19px;
+}
+
+.lm-material-name strong,
+.lm-material-name small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.lm-material-name strong {
+  color: #26364d;
+  margin-bottom: 5px;
+}
+
+.lm-material-name small {
+  color: #8490a2;
+  max-width: 220px;
+  line-height: 1.4;
+}
+
+.lm-type {
+  display: inline-block;
+  padding: 5px 9px;
+  background: #e8eef8;
+  color: #24477e;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.lm-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lm-download-button,
+.lm-delete-button {
+  padding: 8px 11px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lm-download-button {
+  background: #e8eef8;
+  color: #24477e;
+}
+
+.lm-download-button:hover {
+  background: #d8e5f8;
+}
+
+.lm-delete-button {
+  background: #fff0f0;
+  color: #c53030;
+}
+
+.lm-delete-button:hover {
+  background: #ffe0e0;
+}
+
+.lm-delete-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* EMPTY STATE */
+
+.lm-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #718096;
+  background: #f9fbfe;
+  border-radius: 9px;
+}
+
+.lm-empty > span {
+  font-size: 35px;
+}
+
+.lm-empty h3 {
+  color: #26364d;
+  margin: 12px 0 8px;
+}
+
+.lm-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+  .lm-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lm-full-width {
+    grid-column: auto;
+  }
+
+  .lm-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .lm-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .lm-upload-card,
+  .lm-list-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lm-heading h1 {
+    font-size: 23px;
+  }
+
+  .lm-upload-actions {
+    justify-content: stretch;
+  }
+
+  .lm-primary-button {
+    width: 100%;
+  }
+}

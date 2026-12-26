@@ -1,0 +1,254 @@
+
+.student-browse-page {
+    width: 100%;
+    padding-bottom: 30px;
+}
+
+.browse-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.browse-heading h2 {
+    font-size: 24px;
+    color: #1e293b;
+    margin: 0 0 7px;
+}
+
+.browse-heading p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+.browse-count {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.browse-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    padding: 0 15px;
+    height: 48px;
+    margin-bottom: 25px;
+}
+
+.browse-search span {
+    color: #64748b;
+    font-size: 25px;
+}
+
+.browse-search input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #334155;
+    background: transparent;
+}
+
+.browse-success,
+.browse-error {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.browse-success {
+    color: #15803d;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+.browse-error {
+    color: #b91c1c;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.browse-course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 22px;
+}
+
+.browse-course-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.browse-course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.browse-course-banner {
+    height: 115px;
+    padding: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    color: #1d4ed8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.browse-course-icon {
+    font-size: 34px;
+}
+
+.browse-course-body {
+    padding: 20px;
+}
+
+.browse-category {
+    display: inline-block;
+    color: #2563eb;
+    background: #eff6ff;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.browse-course-body h3 {
+    color: #1e293b;
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.browse-description {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+    margin: 0 0 20px;
+}
+
+.browse-instructor {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 20px;
+}
+
+.instructor-avatar {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    color: #475569;
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.browse-instructor div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.browse-instructor small {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.browse-instructor strong {
+    color: #334155;
+    font-size: 12px;
+}
+
+.browse-course-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 15px;
+    gap: 10px;
+}
+
+.published-label {
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.browse-course-footer button {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.browse-course-footer button:hover {
+    background: #1d4ed8;
+}
+
+.browse-course-footer button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.browse-empty {
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 55px 20px;
+    color: #64748b;
+}
+
+.browse-empty-icon {
+    font-size: 38px;
+    color: #94a3b8;
+    margin-bottom: 12px;
+}
+
+.browse-empty h3 {
+    color: #334155;
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+.browse-empty p {
+    font-size: 13px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .browse-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .browse-course-grid {
+        grid-template-columns: 1fr;
+    }
+}

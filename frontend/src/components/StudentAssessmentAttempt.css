@@ -1,0 +1,261 @@
+
+.sat-container {
+    padding: 28px;
+}
+
+.sat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 22px;
+}
+
+.sat-header h2 {
+    margin: 0 0 7px;
+    color: #172b4d;
+}
+
+.sat-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.sat-timer {
+    background: #f1f5ff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.sat-timer span {
+    display: block;
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.sat-timer strong {
+    font-size: 25px;
+    color: #2563eb;
+}
+
+.sat-timer .sat-warning {
+    color: #dc2626;
+}
+
+.sat-progress {
+    display: flex;
+    justify-content: space-between;
+    margin: 22px 0 10px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.sat-progress-track {
+    height: 7px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.sat-progress-fill {
+    height: 100%;
+    background: #4f46e5;
+    transition: width 0.2s ease;
+}
+
+.sat-question {
+    padding: 28px 0;
+}
+
+.sat-question-number {
+    color: #4f46e5;
+    font-weight: 700;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.sat-question h3 {
+    color: #172b4d;
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 0 0 24px;
+}
+
+.sat-options {
+    display: grid;
+    gap: 13px;
+}
+
+.sat-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.sat-option:hover {
+    border-color: #818cf8;
+    background: #f8faff;
+}
+
+.sat-option.selected {
+    border-color: #4f46e5;
+    background: #eef2ff;
+}
+
+.sat-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #4f46e5;
+}
+
+.sat-option-letter {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    border-radius: 7px;
+    font-weight: 700;
+    color: #334155;
+    flex-shrink: 0;
+}
+
+.sat-option-text {
+    color: #334155;
+    line-height: 1.5;
+}
+
+.sat-question-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 22px;
+}
+
+.sat-secondary-button,
+.sat-submit-button {
+    padding: 11px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.sat-secondary-button {
+    background: #eef2f7;
+    color: #334155;
+}
+
+.sat-secondary-button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.sat-submit-button {
+    background: #16a34a;
+    color: white;
+}
+
+.sat-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.sat-question-palette {
+    border-top: 1px solid #e5e7eb;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+.sat-question-palette h4 {
+    color: #334155;
+    margin: 0 0 15px;
+}
+
+.sat-palette-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.sat-palette-button {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: white;
+    color: #475569;
+    cursor: pointer;
+}
+
+.sat-palette-button.answered {
+    background: #dcfce7;
+    border-color: #16a34a;
+    color: #166534;
+}
+
+.sat-palette-button.current {
+    outline: 2px solid #4f46e5;
+    outline-offset: 2px;
+}
+
+.sat-complete {
+    text-align: center;
+    padding: 55px 25px;
+}
+
+.sat-complete-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #15803d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.sat-complete h2 {
+    color: #172b4d;
+}
+
+.sat-complete p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.sat-error {
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .sat-container {
+        padding: 18px;
+    }
+
+    .sat-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .sat-question h3 {
+        font-size: 17px;
+    }
+
+    .sat-question-navigation {
+        flex-wrap: wrap;
+    }
+}

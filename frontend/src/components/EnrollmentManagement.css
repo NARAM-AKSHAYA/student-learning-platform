@@ -1,0 +1,110 @@
+.enrollment-management {
+  width: 100%;
+}
+
+.enrollment-heading,
+.enrollment-detail-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.enrollment-heading h2,
+.enrollment-detail-heading h3 {
+  margin: 0 0 8px;
+  color: #172b4d;
+}
+
+.enrollment-stats {
+  margin-bottom: 25px;
+}
+
+.enrollment-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.enrollment-view-btn,
+.enrollment-close-btn {
+  padding: 8px 13px;
+  border: 1px solid #d8deea;
+  border-radius: 6px;
+  background: #f4f6fa;
+  color: #172b4d;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.enrollment-view-btn:hover,
+.enrollment-close-btn:hover {
+  background: #e8edf5;
+}
+
+.enrollment-detail-panel {
+  margin-top: 28px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e1e6ef;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(23, 43, 77, 0.06);
+}
+
+.enrollment-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.enrollment-detail-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.enrollment-detail-grid span {
+  color: #7b8798;
+  font-size: 13px;
+}
+
+.enrollment-detail-grid strong {
+  color: #26354d;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.enrollment-description {
+  grid-column: 1 / -1;
+}
+
+.enrollment-description p {
+  margin: 0;
+  color: #596579;
+  line-height: 1.6;
+}
+
+.enrollment-close-btn {
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .enrollment-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .enrollment-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enrollment-description {
+    grid-column: auto;
+  }
+
+  .enrollment-detail-panel {
+    padding: 16px;
+  }
+}

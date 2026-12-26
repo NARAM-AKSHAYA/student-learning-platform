@@ -1,0 +1,85 @@
+﻿|-- .vscode
+|-- backend
+|   |-- src
+|   |   |-- config
+|   |   |   \-- database.js
+|   |   |-- controllers
+|   |   |   \-- authController.js
+|   |   |-- middleware
+|   |   |   \-- authMiddleware.js
+|   |   |-- routes
+|   |   |   |-- aiQuestionRoutes.js
+|   |   |   |-- assessmentRoutes.js
+|   |   |   |-- authRoutes.js
+|   |   |   |-- courseRoutes.js
+|   |   |   |-- enrollmentRoutes.js
+|   |   |   |-- materialRoutes.js
+|   |   |   |-- performanceRoutes.js
+|   |   |   |-- supportRoutes.js
+|   |   |   \-- userRoutes.js
+|   |   |-- services
+|   |   |-- utils
+|   |   |   |-- password.js
+|   |   |   \-- runMiddleware.js
+|   |   |-- createAdmin.js
+|   |   \-- server.js
+|   |-- uploads
+|   |   |-- learning-materials
+|   |   |   \-- 84898adc-18c5-4d2c-9e91-2445ac7cc5d4.pdf
+|   |   \-- profile-images
+|   |       \-- f6f52519-01a3-4d27-9223-1b470598ba2d.png
+|   |-- .env
+|   |-- .env.example
+|   |-- .gitignore
+|   |-- package.json
+|   |-- package-lock.json
+|   \-- project-structure.txt
+|-- docs
+|-- frontend
+|   |-- public
+|   |   |-- favicon.svg
+|   |   \-- icons.svg
+|   |-- src
+|   |   |-- assets
+|   |   |   |-- hero.png
+|   |   |   |-- react.svg
+|   |   |   \-- vite.svg
+|   |   |-- components
+|   |   |   |-- AdminDashboard.css
+|   |   |   |-- AdminDashboard.jsx
+|   |   |   |-- AdminSettings.css
+|   |   |   |-- AdminSettings.jsx
+|   |   |   |-- AIQuestionGenerator.css
+|   |   |   |-- AIQuestionGenerator.jsx
+|   |   |   |-- CourseManagement.css
+|   |   |   |-- CourseManagement.jsx
+|   |   |   |-- EnrollmentManagement.css
+|   |   |   |-- EnrollmentManagement.jsx
+|   |   |   |-- InstructorAssessments.css
+|   |   |   |-- InstructorAssessments.jsx
+|   |   |   |-- InstructorDashboard.css
+|   |   |   |-- InstructorDashboard.jsx
+|   |   |   |-- InstructorPerformance.css
+|   |   |   |-- InstructorPerformance.jsx
+|   |   |   |-- InstructorSettings.css
+|   |   |   |-- InstructorSettings.jsx
+|   |   |   |-- LearningMaterials.css
+|   |   |   |-- LearningMaterials.jsx
+|   |   |   |-- PerformanceReports.css
+|   |   |   \-- PerformanceReports.jsx
+|   |   |-- services
+|   |   |   |-- api.js
+|   |   |   \-- authService.js
+|   |   |-- App.css
+|   |   |-- App.jsx
+|   |   |-- index.css
+|   |   \-- main.jsx
+|   |-- .gitignore
+|   |-- eslint.config.js
+|   |-- index.html
+|   |-- package.json
+|   |-- package-lock.json
+|   |-- README.md
+|   \-- vite.config.js
+|-- .gitignore
+\-- project-structure.txt
