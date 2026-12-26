@@ -9,23 +9,18 @@ const pool = new Pool({
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
 
-    // Maximum connections for this application pool
+    // Neon PostgreSQL SSL
+    ssl: {
+        rejectUnauthorized: false
+    },
+
     max: 10,
-
-    // Release idle connections after 30 seconds
     idleTimeoutMillis: 30000,
-
-    // Wait up to 5 seconds for a connection
-    connectionTimeoutMillis: 5000,
-
-    // Prevent queries from running indefinitely
+    connectionTimeoutMillis: 10000,
     statement_timeout: 30000,
-
-    // Prevent idle transactions from holding connections
     idle_in_transaction_session_timeout: 30000,
 });
 
-// Connection monitoring
 pool.on("connect", () => {
     console.log("New PostgreSQL connection established.");
 });
@@ -38,7 +33,6 @@ pool.on("error", (error) => {
     console.error("Unexpected PostgreSQL pool error:", error.message);
 });
 
-// Test database connection
 const connectDatabase = async () => {
     try {
         const result = await pool.query(

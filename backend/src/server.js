@@ -33,6 +33,10 @@ const {
 
 const PORT = process.env.PORT || 5000;
 const MAX_REQUEST_SIZE = 5 * 1024 * 1024;
+const allowedOrigins = [
+    "http://localhost:5173",
+    process.env.FRONTEND_URL
+].filter(Boolean);
 
 const PROFILE_IMAGE_DIR = path.join(
     __dirname,
@@ -145,10 +149,13 @@ const serveProfileImage = async (res, pathname) => {
 
 // Create HTTP server
 const server = http.createServer(async (req, res) => {
-    res.setHeader(
-        "Access-Control-Allow-Origin",
-        "http://localhost:5173"
-    );
+    const origin = req.headers.origin;
+
+if (origin && allowedOrigins.includes(origin)) {
+    res.setHeader("Access-Control-Allow-Origin", origin);
+}
+
+res.setHeader("Vary", "Origin");
 
     res.setHeader(
         "Access-Control-Allow-Methods",
